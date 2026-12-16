@@ -164,6 +164,9 @@
       projects: {
         heading: "Proyectos",
         chanchito: {
+          demoLabel: "Ver demo",
+          demoAria: "Abrir demo en vivo de el-chanchito",
+          repoAria: "Ver repositorio de el-chanchito en GitHub",
           summary:
             "Gestor de finanzas personales open-source, self-hosted y single-owner. Reemplaza planillas manuales por una PWA accesible desde la nube para registrar gastos diarios y proyectar presupuestos de futuros viajes.",
           bullets: [
@@ -257,6 +260,9 @@
       projects: {
         heading: "Projects",
         chanchito: {
+          demoLabel: "Live demo",
+          demoAria: "Open el-chanchito live demo",
+          repoAria: "View el-chanchito repository on GitHub",
           summary:
             "Open-source, self-hosted, single-owner personal finance manager. Replaces manual spreadsheets with a cloud-accessible PWA for daily expense tracking and forecasting upcoming trip budgets.",
           bullets: [
