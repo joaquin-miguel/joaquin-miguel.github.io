@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Strict CSP: blocks inline scripts, eval, objects, and external asset origins -->
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none';"
+  >
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta
+    name="description"
+    content="Joaquín Miguel — Analista de Sistemas, Infraestructura y Datos. Python, SQL, PostgreSQL, Linux y Docker."
+  >
+  <title>Joaquín Miguel — Analista de Sistemas, Infraestructura y Datos</title>
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2318181b'/%3E%3Ctext x='16' y='21.5' text-anchor='middle' font-family='ui-monospace,monospace' font-size='14' font-weight='600' fill='%23ececef'%3EJM%3C/text%3E%3C/svg%3E"
+  >
+  <link rel="stylesheet" href="./styles.css">
+  <!-- Loaded synchronously without inline script so saved theme/lang apply before first paint (zero FOUC under strict CSP) -->
+  <script src="./app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="a11y.skipToContent">
+    Saltar al contenido principal
+  </a>
+
+  <div class="container">
+    <header class="site-header">
+      <div class="top-bar">
+        <div class="lang-switch" role="group" aria-label="Selector de idioma" data-i18n-aria="a11y.langGroup">
+          <button
+            type="button"
+            class="lang-btn"
+            data-lang-option="es"
+            aria-pressed="true"
+            aria-label="Cambiar idioma a español"
+          >
+            ES
+          </button>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <button
+            type="button"
+            class="lang-btn"
+            data-lang-option="en"
+            aria-pressed="false"
+            aria-label="Switch language to English"
+          >
+            EN
+          </button>
+        </div>
+
+        <button
+          type="button"
+          id="theme-toggle"
+          class="theme-btn"
+          aria-label="Activar modo oscuro"
+          title="Activar modo oscuro"
+        >
+          <!-- Moon icon (shown in light mode) -->
+          <svg
+            class="icon-moon"
+            width="16"
+            height="16"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <!-- Sun icon (shown in dark mode) -->
+          <svg
+            class="icon-sun"
+            width="16"
+            height="16"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+      </div>
+
+      <h1 class="site-name">Joaquín Miguel</h1>
+      <p class="site-subtitle" data-i18n="header.subtitle">
+        Analista de Sistemas, Infraestructura y Datos · Python · SQL · Docker
+      </p>
+      <p class="site-location">Buenos Aires, Argentina</p>
+
+      <nav class="header-links" aria-label="Enlaces principales" data-i18n-aria="a11y.primaryLinks">
+        <a href="https://github.com/joaquin-miguel" target="_blank" rel="noopener noreferrer">
+          GitHub
+        </a>
+        <span class="link-sep" aria-hidden="true">·</span>
+        <a href="https://www.linkedin.com/in/miguel-joaquin" target="_blank" rel="noopener noreferrer">
+          LinkedIn
+        </a>
+        <span class="link-sep" aria-hidden="true">·</span>
+        <a href="mailto:joaquin-miguel@outlook.com">
+          joaquin-miguel@outlook.com
+        </a>
+        <span class="link-sep" aria-hidden="true">·</span>
+        <a
+          id="cv-download"
+          class="cv-link"
+          href="./cv/CV_Joaquin_Miguel_ES.pdf"
+          download="CV_Joaquin_Miguel_ES.pdf"
+          data-i18n="header.cvLabel"
+        >
+          Descargar CV (PDF)
+        </a>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <!-- Section 1: About -->
+      <section class="section" aria-labelledby="heading-about">
+        <h2 id="heading-about" class="section-title" data-i18n="about.heading">Sobre mí</h2>
+        <p data-i18n="about.body">
+          Estudiante avanzado de la Licenciatura en Ciencia de Datos (UNSAM, 70% completado) con más de 3 años de experiencia implementando, integrando y administrando sistemas en producción sobre Linux, Docker y PostgreSQL para más de 7.000 usuarios activos. Enfocado en conectar aplicaciones, automatizar circuitos operativos y desarrollar herramientas backend y web con Python y SQL.
+        </p>
+      </section>
+
+      <!-- Section 2: Projects -->
+      <section class="section" aria-labelledby="heading-projects">
+        <h2 id="heading-projects" class="section-title" data-i18n="projects.heading">Proyectos</h2>
+
+        <article class="entry">
+          <h3 class="entry-title">
+            <a
+              href="https://github.com/joaquin-miguel/el-chanchito"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              el-chanchito<span class="external-indicator" aria-hidden="true"> ↗</span>
+            </a>
+          </h3>
+          <p class="entry-summary" data-i18n="projects.chanchito.summary">
+            Gestor de finanzas personales open-source, self-hosted y single-owner. Reemplaza planillas manuales por una PWA accesible desde la nube para registrar gastos diarios y proyectar presupuestos de futuros viajes.
+          </p>
+          <ul class="entry-bullets" data-i18n-list="projects.chanchito.bullets">
+            <li>Base de datos PostgreSQL 18.7 con aislamiento por esquema (negocio) y roles de mínimo privilegio (owner exclusivo para migraciones Alembic; rol chanchito_app sin DDL para la API) y hashing Argon2id.</li>
+            <li>Backend en Python 3.15+ (uv), FastAPI, Pydantic v2 y SQLAlchemy 2.0 (psycopg 3), con calidad de código verificada mediante ruff, mypy --strict y pytest.</li>
+            <li>Frontend PWA en React, TypeScript, Tailwind CSS y shadcn/ui con visualización en Recharts y cliente tipado autogenerado desde OpenAPI.</li>
+          </ul>
+          <ul class="stack-list" aria-label="Tecnologías utilizadas" data-i18n-aria="a11y.stackList">
+            <li class="stack-pill">Python 3.15</li>
+            <li class="stack-pill">FastAPI</li>
+            <li class="stack-pill">PostgreSQL 18</li>
+            <li class="stack-pill">SQLAlchemy</li>
+            <li class="stack-pill">React</li>
+            <li class="stack-pill">TypeScript</li>
+            <li class="stack-pill">Docker</li>
+            <li class="stack-pill">OpenAPI</li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- Section 3: Experience -->
+      <section class="section" aria-labelledby="heading-experience">
+        <h2 id="heading-experience" class="section-title" data-i18n="experience.heading">Experiencia</h2>
+
+        <article class="entry">
+          <h3 class="entry-title">Universidad Nacional de la Defensa (UNDEF)</h3>
+          <p class="entry-meta">
+            <span data-i18n="experience.undef.role">Analista de Infraestructura, Aplicaciones y Datos</span>
+            <span class="meta-sep" aria-hidden="true">·</span>
+            <span class="entry-date" data-i18n="experience.undef.period">Mar 2023 – Presente</span>
+          </p>
+          <ul class="entry-bullets" data-i18n-list="experience.undef.bullets">
+            <li>Aprovisionamiento desde cero de servidores Linux (Debian sobre Proxmox) y administración de ~14 contenedores en producción y desarrollo/testing con Docker Compose, Bash y enrutamiento de subdominios en Traefik.</li>
+            <li>Implementación, personalización e integración entre sistemas críticos de gestión (ERP de RR.HH. y liquidación de sueldos, gestión académica y reporting) mediante APIs, brindando soporte técnico L2/L3 para +7.000 usuarios activos.</li>
+            <li>Desarrollo en PHP 8 y SQL de una interfaz conectada a una API documental para automatizar circuitos de autorización con firma digital, ahorrando meses de gestión manual.</li>
+            <li>Modelado de tablas y vistas en PostgreSQL, consultas complejas (CTEs, funciones, triggers), saneamiento de integridad referencial, migraciones de esquemas/datos y respaldos con pg_dump.</li>
+          </ul>
+          <ul class="stack-list" aria-label="Tecnologías utilizadas" data-i18n-aria="a11y.stackList">
+            <li class="stack-pill">PostgreSQL</li>
+            <li class="stack-pill">Linux (Debian)</li>
+            <li class="stack-pill">Docker Compose</li>
+            <li class="stack-pill">Proxmox</li>
+            <li class="stack-pill">Traefik</li>
+            <li class="stack-pill">PHP 8</li>
+            <li class="stack-pill">Bash</li>
+            <li class="stack-pill">SQL</li>
+          </ul>
+        </article>
+
+        <article class="entry">
+          <h3 class="entry-title" data-i18n="experience.army.org">Ejército Argentino</h3>
+          <p class="entry-meta">
+            <span data-i18n="experience.army.role">Soporte IT</span>
+            <span class="meta-sep" aria-hidden="true">·</span>
+            <span class="entry-date" data-i18n="experience.army.period">Abr 2022 – Mar 2023</span>
+          </p>
+          <ul class="entry-bullets" data-i18n-list="experience.army.bullets">
+            <li>Resolución remota de incidentes mediante sistema de tickets, diagnóstico de hardware/red y administración de altas y permisos de usuarios.</li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- Section 4: Technical Skills -->
+      <section class="section" aria-labelledby="heading-skills">
+        <h2 id="heading-skills" class="section-title" data-i18n="skills.heading">Habilidades Técnicas</h2>
+
+        <dl class="skills-list">
+          <div class="skill-row">
+            <dt class="skill-category" data-i18n="skills.databases.label">Bases de Datos &amp; SQL</dt>
+            <dd class="skill-detail" data-i18n="skills.databases.detail">
+              PostgreSQL (administración, modelado relacional, migraciones, backups con pg_dump, gestión de roles y permisos), SQL (CTEs, funciones, triggers, integridad referencial).
+            </dd>
+          </div>
+          <div class="skill-row">
+            <dt class="skill-category" data-i18n="skills.development.label">Desarrollo &amp; Datos</dt>
+            <dd class="skill-detail" data-i18n="skills.development.detail">
+              Python 3 (FastAPI, SQLAlchemy, Pydantic, Pandas, NumPy, PyMC, pytest), PHP 8, TypeScript, React, integración de APIs REST / OpenAPI.
+            </dd>
+          </div>
+          <div class="skill-row">
+            <dt class="skill-category" data-i18n="skills.infrastructure.label">Infraestructura &amp; Contenedores</dt>
+            <dd class="skill-detail" data-i18n="skills.infrastructure.detail">
+              Linux (Debian), Docker, Docker Compose, Proxmox, Traefik, Bash scripting, Git.
+            </dd>
+          </div>
+          <div class="skill-row">
+            <dt class="skill-category" data-i18n="skills.visualization.label">Visualización &amp; Cloud</dt>
+            <dd class="skill-detail" data-i18n="skills.visualization.detail">
+              Power BI, Looker Studio, Excel avanzado, AWS (nociones de S3, IAM, Lambda).
+            </dd>
+          </div>
+        </dl>
+      </section>
+
+      <!-- Section 5: Education & Languages -->
+      <section class="section" aria-labelledby="heading-education">
+        <h2 id="heading-education" class="section-title" data-i18n="education.heading">Educación e Idiomas</h2>
+
+        <article class="entry">
+          <h3 class="entry-title">Universidad Nacional de San Martín (UNSAM)</h3>
+          <p class="entry-meta">
+            <span data-i18n="education.unsam.degree">Licenciatura en Ciencia de Datos</span>
+            <span class="meta-sep" aria-hidden="true">·</span>
+            <span class="entry-date" data-i18n="education.unsam.period">Mar 2023 – Presente</span>
+          </p>
+          <p class="entry-detail" data-i18n="education.unsam.detail">
+            (70% completado, 8 materias restantes). Estadística, inferencia bayesiana (PyMC), estructuras de datos y bases de datos relacionales.
+          </p>
+        </article>
+
+        <dl class="skills-list languages-list">
+          <div class="skill-row">
+            <dt class="skill-category" data-i18n="education.languages.label">Idiomas</dt>
+            <dd class="skill-detail" data-i18n="education.languages.detail">
+              Español (Nativo) · Inglés B2 (Certificado EF SET)
+            </dd>
+          </div>
+        </dl>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Joaquín Miguel · Buenos Aires, Argentina</p>
+    </footer>
+  </div>
+</body>
+</html>
